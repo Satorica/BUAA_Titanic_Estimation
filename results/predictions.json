@@ -1,0 +1,32 @@
+{
+  "Jack": {
+    "input_features": {
+      "name": "Jack",
+      "Pclass": 3,
+      "Sex": "male",
+      "Age": 20,
+      "SibSp": 0,
+      "Fare": 7.25
+    },
+    "mean_probability": 0.4880730758028787,
+    "hdi_95_lower": 0.3400437181194887,
+    "hdi_95_upper": 0.641268734663301,
+    "predicted_class": "Died",
+    "confidence": "Low"
+  },
+  "Rose": {
+    "input_features": {
+      "name": "Rose",
+      "Pclass": 1,
+      "Sex": "female",
+      "Age": 17,
+      "SibSp": 1,
+      "Fare": 100
+    },
+    "mean_probability": 0.9763972770113896,
+    "hdi_95_lower": 0.9421312655683057,
+    "hdi_95_upper": 0.9988926192198604,
+    "predicted_class": "Survived",
+    "confidence": "High"
+  }
+}

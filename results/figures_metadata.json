@@ -1,0 +1,17 @@
+{
+  "generated_at": "2025-12-29 01:17:45",
+  "figures_directory": "results\\figures",
+  "available_figures": {
+    "confusion_matrix.png": "混淆矩阵 - 展示模型分类结果的详细情况",
+    "roc_curve.png": "ROC曲线 - 评估模型在不同阈值下的性能",
+    "calibration_curve.png": "校准曲线 - 评估预测概率的准确性",
+    "trace_plot.png": "MCMC轨迹图 - 检查采样过程的收敛性",
+    "rhat_diagnostics.png": "R-hat诊断图 - 量化收敛程度",
+    "feature_importance.png": "特征重要性分析 - 展示各特征对生还率的影响",
+    "odds_ratio.png": "Odds Ratio分析 - 特征影响力的直观展示",
+    "feature_ranking.png": "特征排名 - 按影响力大小排序",
+    "prediction_distribution.png": "预测概率分布 - 按真实标签分组",
+    "summary_dashboard.png": "综合分析面板 - 一页式汇总报告"
+  },
+  "total_count": 10
+}

@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "timestamp": "2025-12-29 01:17:45",
+    "model_type": "Bayesian Logistic Regression",
+    "inference_method": "MCMC (NUTS)",
+    "n_features": 5,
+    "features": [
+      "Pclass",
+      "Sex",
+      "Age",
+      "SibSp",
+      "Fare"
+    ]
+  },
+  "model_config": {
+    "priors": {
+      "alpha": "Normal(mu=0, sigma=5)",
+      "betas": "Normal(mu=0, sigma=5)"
+    },
+    "likelihood": "Bernoulli",
+    "link_function": "Logit (Sigmoid)"
+  },
+  "mcmc_settings": {
+    "n_chains": 4,
+    "n_draws": 1000,
+    "tuning_steps": 1000,
+    "sampler": "NUTS"
+  },
+  "posterior_parameters": {
+    "alpha": {
+      "mean": -0.19885052579345,
+      "std": 0.2246689907911772,
+      "hdi_95_lower": -0.6227010052802552,
+      "hdi_95_upper": 0.260958635933879
+    },
+    "betas": {
+      "Pclass": {
+        "mean": -0.10649205046045032,
+        "std": 0.23407888775853522,
+        "hdi_95_lower": -0.5743334602000301,
+        "hdi_95_upper": 0.3506172445436206,
+        "odds_ratio": 0.8989821946273365,
+        "interpretation": "negative",
+        "significant": false
+      },
+      "Sex": {
+        "mean": 3.4986558579318863,
+        "std": 0.6713512135646387,
+        "hdi_95_lower": 2.218666533284676,
+        "hdi_95_upper": 4.799453992952168,
+        "odds_ratio": 33.07096998835104,
+        "interpretation": "positive",
+        "significant": true
+      },
+      "Age": {
+        "mean": -0.4293801477866508,
+        "std": 0.2233002865948093,
+        "hdi_95_lower": -0.8618070568837497,
+        "hdi_95_upper": 0.015007618741296913,
+        "odds_ratio": 0.6509124392195597,
+        "interpretation": "negative",
+        "significant": false
+      },
+      "SibSp": {
+        "mean": 0.14241837959741144,
+        "std": 0.2401924191246317,
+        "hdi_95_lower": -0.3053191626304185,
+        "hdi_95_upper": 0.6348688614615928,
+        "odds_ratio": 1.1530589639796407,
+        "interpretation": "positive",
+        "significant": false
+      },
+      "Fare": {
+        "mean": 0.029460643693832517,
+        "std": 0.21361059988741343,
+        "hdi_95_lower": -0.41301560534695986,
+        "hdi_95_upper": 0.43497787843704394,
+        "odds_ratio": 1.029898901657771,
+        "interpretation": "positive",
+        "significant": false
+      }
+    }
+  },
+  "diagnostics": {
+    "r_hat": {
+      "alpha": 1.0002119058431223,
+      "betas": {
+        "Pclass": 1.0006878739962135,
+        "Sex": 1.000776308515838,
+        "Age": 1.0003928003571345,
+        "SibSp": 1.0004804905771567,
+        "Fare": 0.9999050158637329
+      }
+    },
+    "effective_sample_size": {
+      "alpha": 4137.105622237396,
+      "betas": {
+        "Pclass": 3240.133496648166,
+        "Sex": 4137.084912077543,
+        "Age": 3788.705691643017,
+        "SibSp": 3587.8693512194172,
+        "Fare": 4068.405085680174
+      }
+    }
+  },
+  "performance_metrics": {
+    "accuracy": 0.7560975609756098,
+    "precision": 0.8148148148148148,
+    "recall": 0.8148148148148148,
+    "f1_score": 0.8148148148148148,
+    "specificity": 0.6428571428571429,
+    "roc_auc": 0.8558201058201058,
+    "confusion_matrix": {
+      "tn": 9,
+      "fp": 5,
+      "fn": 5,
+      "tp": 22
+    }
+  },
+  "predictions": {
+    "Jack": {
+      "input_features": {
+        "name": "Jack",
+        "Pclass": 3,
+        "Sex": "male",
+        "Age": 20,
+        "SibSp": 0,
+        "Fare": 7.25
+      },
+      "mean_probability": 0.4880730758028787,
+      "hdi_95_lower": 0.3400437181194887,
+      "hdi_95_upper": 0.641268734663301,
+      "predicted_class": "Died",
+      "confidence": "Low"
+    },
+    "Rose": {
+      "input_features": {
+        "name": "Rose",
+        "Pclass": 1,
+        "Sex": "female",
+        "Age": 17,
+        "SibSp": 1,
+        "Fare": 100
+      },
+      "mean_probability": 0.9763972770113896,
+      "hdi_95_lower": 0.9421312655683057,
+      "hdi_95_upper": 0.9988926192198604,
+      "predicted_class": "Survived",
+      "confidence": "High"
+    }
+  }
+}
